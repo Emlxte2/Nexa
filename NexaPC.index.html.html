@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <title>NexaPC</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #0f172a;
+            color: white;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+        .section {
+            padding: 40px;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 15px;
+            margin: 15px;
+            border-radius: 12px;
+            width: 220px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #38bdf8;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .tip {
+            font-size: 14px;
+            color: #38bdf8;
+            margin-top: 10px;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>NexaPC</h1>
+    <p>Сглоби своя перфектен компютър</p>
+</header>
+
+<nav>
+    <a href="#">Начало</a>
+    <a href="#">Части</a>
+    <a href="#">Ръководства</a>
+    <a href="#">Контакти</a>
+</nav>
+
+<section class="hero">
+    <h1>Добре дошъл в NexaPC</h1>
+    <p>Най-доброто място за компютърни части и съвети</p>
+</section>
+
+<section class="section">
+    <h2>Основни компоненти</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7" alt="CPU">
+            <h3>Процесор (CPU)</h3>
+            <p>Мозъкът на компютъра</p>
+            <p class="tip">Съвет: Избирай повече ядра за мултитаскинг и висока честота за игри.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704" alt="GPU">
+            <h3>Видеокарта (GPU)</h3>
+            <p>Отговаря за графиката</p>
+            <p class="tip">Съвет: За игри – гледай VRAM (8GB+ е добър избор).</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1562976540-1502c2145186" alt="RAM">
+            <h3>RAM</h3>
+            <p>Бърза памет за работа</p>
+            <p class="tip">Съвет: Минимум 16GB за модерен компютър.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1614064641938-3bbee52942c7" alt="SSD">
+            <h3>SSD</h3>
+            <p>Съхранение на данни</p>
+            <p class="tip">Съвет: NVMe SSD е много по-бърз от стандартен SATA.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>Как да избереш правилните части?</h2>
+    <p>
+        ✔ Балансирай компонентите – не взимай скъп GPU със слаб CPU.<br><br>
+        ✔ Проверявай съвместимост (socket, RAM тип).<br><br>
+        ✔ Винаги мисли за бъдещ upgrade.<br><br>
+        ✔ Чети ревюта и сравнения преди покупка.
+    </p>
+</section>
+
+<section class="section">
+    <h2>За нас</h2>
+    <p>
+        NexaPC е проект, създаден с цел да помогне на хората да разберат компютърните технологии
+        и да изберат най-добрите компоненти.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 NexaPC | Всички права запазени</p>
+</footer>
+
+</body>
+</html>
